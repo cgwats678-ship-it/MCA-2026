@@ -5,5 +5,5 @@ I transcribed the score by hand, which was relatively simple and also tedious. Y
 
 ### Week 2 PDFs
 
-* [First PDF Title](week-02/begged 1-2.pdf)
-* [Second PDF Title](week-02/begged 3-4.pdf)
+* [First PDF Title](week-02/begged-1-2.pdf)
+* [Second PDF Title](week-02/begged-3-4.pdf)
