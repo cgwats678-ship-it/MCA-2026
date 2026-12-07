@@ -14,3 +14,21 @@ For this week, I found three tracks relating to Olivia Rodrigo, and I created a 
 ![vampire](vampire.png)
 
 ## Task 2
+
+### Histograms computed from spectrograms
+
+![love is embarrassing spectogram](love_is_embarrassing_spect.png)
+![lacy spectogram](lacy_spect.png)
+![vampire spectogram](vampire_spect.png
+
+### Histograms computed from MFCCs
+
+![love is embarrassing MFCC](love_is_embarrassing_MFCC.png)
+![lacy MFCC](lacy_MFCC.png)
+![vampire MFCC](vampire_MFCC.png)
+
+### Histograms computed from chromagrams
+
+![love is embarrassing chromagram](love_is_embarrassing_chrom.png)
+![lacy chromagram](lacy_chrom.png)
+![vampire](vampire_chrom.png)
