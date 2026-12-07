@@ -19,3 +19,5 @@ Different pieces of music can provide a variety of metadata, but this is a list 
 
 ## Task 2
 My modified MEI file can be found [here](beggedmei%20(1).mei)
+
+I had trouble switching to mei-all, so I used mei-basic and copy and pasted links instead of using auth.uri.
