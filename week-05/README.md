@@ -5,10 +5,15 @@
 Different pieces of music can provide a variety of metadata, but this is a list of metadata that provides important information about a piece and can apply to many different kinds of pieces:
 
 **Title**: The name of the piece
+
 **Composer**: The person/people that created the work
+
 **Arranger**: The person/people that transcribed the work
+
 **Lyricist**: The person/people that wrote the words
+
 **Publisher**: The person/people that published the work
+
 **Date of Publication**: When the work was published
 
 
