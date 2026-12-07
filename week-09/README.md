@@ -17,18 +17,36 @@ For this week, I found three tracks relating to Olivia Rodrigo, and I created a 
 
 ### Histograms computed from spectrograms
 
+**love is embarrassing**
 ![love is embarrassing spectogram](love_is_embarrassing_spect.png)
+
+**lacy**
 ![lacy spectogram](lacy_spect.png)
+
+**vampire**
 ![vampire spectogram](vampire_spect.png)
 
 ### Histograms computed from MFCCs
 
+**love is embarrassing**
 ![love is embarrassing MFCC](love_is_embarrassing_MFCC.png)
+
+**lacy**
 ![lacy MFCC](lacy_MFCC.png)
+
+**vampire**
 ![vampire MFCC](vampire_MFCC.png)
 
 ### Histograms computed from chromagrams
 
+**love is embarrassing**
 ![love is embarrassing chromagram](love_is_embarrassing_chrom.png)
+
+**lacy**
 ![lacy chromagram](lacy_chrom.png)
+
+**vampire**
 ![vampire](vampire_chrom.png)
+
+
+As someone who is studying music, I have a heavy background in music theory. 
