@@ -13,3 +13,6 @@
 | **Sample Rate** | 48 kHz | 48 kHz | 48 kHz |
 | **Bitrate** | 320 kbits/s | 320kbits/s | 320kbits/s|
 | **Duration** | 4:15 | 3:17 | 4:07 |
+
+![MetaData Table](week_8_chart.png)
+
