@@ -19,7 +19,7 @@ For this week, I found three tracks relating to Olivia Rodrigo, and I created a 
 
 ![love is embarrassing spectogram](love_is_embarrassing_spect.png)
 ![lacy spectogram](lacy_spect.png)
-![vampire spectogram](vampire_spect.png
+![vampire spectogram](vampire_spect.png)
 
 ### Histograms computed from MFCCs
 
