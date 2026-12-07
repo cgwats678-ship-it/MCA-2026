@@ -16,4 +16,9 @@ The following are relevant features of my piece extracted from my [csv file](beg
 
 **Most Common Rhythmic Value**: 0.5
 
+## Task 2
+The following are charts I generated from the Python notebook. 
+
+[Piano Roll](piano%20roll%20begged.png)
+
 
