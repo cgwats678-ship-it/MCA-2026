@@ -2,8 +2,11 @@
 # Week 3: Encoding Basics for Notation
 
 ## Task 1
+Our first task for this week was to export our musescore files to MusicXML and MEI files. I have attached these files below.
 [MusicXML File](begged.mxl)
 
 [MEI File](beggedmei.mei)
 
 ## Task 2
+Our second task was to render our MEI file using Verovio in Github. I have attached the rendering [here](https://cgwats678-ship-it.github.io/MCA-2026/verovio.html)
+
