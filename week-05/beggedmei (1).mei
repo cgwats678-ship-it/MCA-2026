@@ -16,7 +16,7 @@
             </respStmt>
          </titleStmt>
          <pubStmt>
-            <date isodate="2026-11-24T14:22:30" />
+            <date>"2026-11-24"<date/>
          </pubStmt>
       </fileDesc>
    </meiHead>
