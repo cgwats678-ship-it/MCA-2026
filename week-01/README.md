@@ -12,3 +12,10 @@ Official CDs and vinyls are available on Olivia Rodrigo's website. Otherwise, al
 
 ## Challenges
 It appears that not many people look for metadata on music because there is no one platform that readily indicates the information it contains. There is no one concentrated place online to find all the metadata surrounding a song. Working with this music, I also discovered that there are many hoops to jump through to avoid breaking copyright laws and regulations.
+
+[Home](https://cgwats678-ship-it.github.io/MCA-2026/) 
+<div align="right">
+
+[Week 2: Notated Music](https://cgwats678-ship-it.github.io/MCA-2026/week-02/README.md/)
+
+</div>
