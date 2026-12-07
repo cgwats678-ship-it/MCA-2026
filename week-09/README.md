@@ -4,10 +4,13 @@
 ## Task 1
 For this week, I found three tracks relating to Olivia Rodrigo, and I created a Spectogram, a Mel Frequency Cepstral Coefficient, and Chromogram for all three using Sonic Visualiser. These are the results:
 
+**love is embarrassing**
 ![love is embarrassing](love%20is%20embarrassing.png)
 
+**lacy**
 ![lacy](lacy.png)
 
+**vampire**
 ![vampire](vampire.png)
 
 ## Task 2
