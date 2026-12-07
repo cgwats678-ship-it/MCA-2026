@@ -21,4 +21,12 @@ The following are charts I generated from the Python notebook.
 
 ![Piano Roll](piano%20roll%20begged.png)
 
+This piano roll chart shows the length, pitch and order of notes in different parts of the song. The measures corresponding with the verses are more spread out, which tells us there is more variation during those parts of the song. In contrast, certain notes are very concentrated and drawn out during the chorus. This tells us that there is more repetition as well as more sustained notes during the chorus. 
 
+![Pitch Histogram](pitch%20histogram%20begged.png)
+
+This histogram shows many times a specific pitch is played during the song. According to the chart, the most common pitch in my song is Eb3. 
+
+![Scatterplot](scatterplot%20begged.png)
+
+This scatterplot shows the pitch and duration of the notes. The more opaque the dot is on the plot, the more frequently that note is hit at that duration. The plot matches my song because there are many 16th, 8th, and quarter notes throughout the song. 
