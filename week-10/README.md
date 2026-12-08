@@ -3,4 +3,14 @@
 
 ## Task 1
 
+For this task, I replaced the country tasks from our group project with my tracks from last week. So Tracks 0-3 are classical, Tracks 4-6 are rock, and Tracks 7-9 are pop. 
+
+![Colorbar](real_colorbar.png)
+![Scatter Plot](mylegend.png)
+
+This colourbar plot shows the similarities (or lack thereof) between the different tracks. Tracks 0-5 seem to be the most cohesive together, as they have darker colours among them. Tracks 6-8 also seem to be very similar as they all have very dark squares. Track 9 appears to be the most different from every other track. 
+
+## Task 2
+
+
 
