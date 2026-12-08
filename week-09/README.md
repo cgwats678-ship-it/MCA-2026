@@ -49,4 +49,4 @@ For this week, I found three tracks relating to Olivia Rodrigo, and I created a 
 ![vampire](vampire_chrom.png)
 
 
-As someone who is studying music, I have a heavy background in music theory. 
+For the analysis of this section, I have decided to compare the different Mel-Frequency Cepstral Coefficient histograms, which exemplify the change in tonal quality throughout the song. All three songs have a similar overall bell-curve shape around 0. The song "lacy" has the least variation, which makes sense because it is the least upbeat of the three songs. It maintains a similar colour throughout the song. "Vampire" and "love is embarrassing" extend a bit further downward on the graph than "lacy" does. They also have sharper peaks, which indicates a greater variation in timbre. This makes sense after listening to the songs, because both "love is embarrassing" and "vampire" have a bigger buildup and drop in the chorus than "lacy." Overall, the songs are quite similar, which is to be expected since they ultimately come from the same musician. 
