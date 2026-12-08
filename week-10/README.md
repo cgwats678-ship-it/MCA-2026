@@ -14,9 +14,9 @@ This colourbar plot shows the similarities (or lack thereof) between the differe
 ### Original Score
 ![begged page one](begged-1.png) ![begged page two](begged-2.png) ![begged page three](begged-3.png) ![begged page four](begged-4.png)
 
-### Polyphonic Transcription
+### Polyphonic Transcription Score
 ![page one](beggedpolyphonic-1.png) ![page two](beggedpolyphonic-2.png) ![page three](beggedpolyphonic-3.png) ![page four](beggedpolyphonic-4.png) ![page five](beggedpolyphonic-5.png) ![page six](beggedpolyphonic-6.png)
 
 
-
+The polyphonic transcription of my original MuseScore is very different than what I would have expected. It has changed the octaves and durations of several notes, and placed rests on odd spots. It has somehow overcomplicated parts of the song that do not need to be complicated. It also sounds different when you play it, not only because of the notes that have been moved, but because it is in an entirely different key and time signature. This ultimately shows that automated transcription is not highly recommendable, especially in comparison to human transcription. 
 
