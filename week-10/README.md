@@ -11,6 +11,12 @@ For this task, I replaced the country tasks from our group project with my track
 This colourbar plot shows the similarities (or lack thereof) between the different tracks. Tracks 0-5 seem to be the most cohesive together, as they have darker colours among them. Tracks 6-8 also seem to be very similar as they all have very dark squares. Track 9 appears to be the most different from every other track. 
 
 ## Task 2
+### Original Score
+![begged page one](begged-1.png) ![begged page two](begged-2.png) ![begged page three](begged-3.png) ![begged page four](begged-4.png)
+
+### Polyphonic Transcription
+![page one](beggedpolyphonic-1.png) ![page two](beggedpolyphonic-2.png) ![page three](beggedpolyphonic-3.png) ![page four](beggedpolyphonic-4.png) ![page five](beggedpolyphonic-5.png) ![page six](beggedpolyphonic-6.png)
+
 
 
 
